@@ -1,0 +1,58 @@
+name: Playback error
+description: Music stops, fails to start, or errors out during playback
+labels: [ "bug:unconfirmed", "area:playback" ]
+
+body:
+  - type: checkboxes
+    id: latest_release
+    attributes:
+      label: Latest Release
+      description: Check the [Releases page](https://github.com/jaybhayeom/zylo/releases) before filing.
+      options:
+        - label: I confirm I am on the latest release and the problem still happens.
+          required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Android
+        - Desktop (Windows)
+        - Desktop (macOS)
+        - Desktop (Linux)
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: App Version
+      placeholder: e.g. 2.7.0
+    validations:
+      required: true
+
+  - type: textarea
+    id: bug_description
+    attributes:
+      label: Describe the Bug
+      placeholder: What happens — does playback stop, fail to start, skip, or show an error?
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. …
+        2. …
+        3. …
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log / Error Details
+      placeholder: Paste any error message or crash log shown.

@@ -1,0 +1,20 @@
+package org.simpmusic.cast
+
+import android.content.Context
+import androidx.media3.common.Player
+import com.maxrave.logger.Logger
+
+// NON-CAST build: Google Cast is not available in this build flavor. All
+// functions are safe no-ops so callers never need to branch on build flavor.
+
+fun initCast(context: Context): Boolean {
+    Logger.d("Cast", "NON-CAST build: Google Cast is not available")
+    return false
+}
+
+fun wrapWithCastPlayer(
+    context: Context,
+    localPlayer: Player,
+): Player = localPlayer
+
+fun currentCastDeviceName(): String? = null

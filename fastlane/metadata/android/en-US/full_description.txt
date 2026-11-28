@@ -1,0 +1,15 @@
+Zylo — Ad-free music streaming and offline playback built with Kotlin Multiplatform and Jetpack Compose.
+
+<br><b>Features:</b>
+
+- Ad-free background music streaming powered by AndroidX Media3
+- Browse Home, Charts, Podcasts, and Moods & Genres
+- Search tracks, albums, artists, and playlists
+- Offline caching and smart downloads
+- Synchronized lyrics from LRCLIB and YouTube Transcript
+- 10-band equalizer, AutoEq profiles, crossfade, and 8D audio
+- Custom Material 3 Expressive, AMOLED, and Apple Music-style player themes
+- Radio Builder, Replay Mix, and on-device listening analytics
+- SponsorBlock and Return YouTube Dislike support
+- Built-in GitHub Releases in-app update checker
+- Android Auto support and home screen widgets

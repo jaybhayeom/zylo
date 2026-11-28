@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Left rounded triangle of the Z emblem, matched to artwork proportions inside 44dp safe zone -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M35,48 Q35,45.5 37.5,45.5 L54.2,45.5 Q57.2,45.5 55.3,47.8 L37.6,68.2 Q35,70.5 35,67 Z" />
+    <!-- Right rounded triangle of the Z emblem -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M70.5,39.5 Q73,37 73,40.5 L73,63.3 L53,63.3 Q49.5,63.3 51.8,60.6 Z" />
+</vector>

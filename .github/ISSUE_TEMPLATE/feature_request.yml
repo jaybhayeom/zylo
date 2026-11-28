@@ -1,0 +1,26 @@
+name: Feature request
+description: Suggest an improvement or new idea for Zylo
+labels: [ "enhancement" ]
+
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Description
+      placeholder: Describe the underlying problem or use case.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      placeholder: Explain the feature or improvement you would like to see.
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      placeholder: Add any extra details, mockups, or references.

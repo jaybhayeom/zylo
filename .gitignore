@@ -1,0 +1,33 @@
+*.iml
+.gradle
+/local.properties
+local.properties
+/.idea
+/.idea/**
+.DS_Store
+/build
+**/build/
+/captures
+.externalNativeBuild
+**/.cxx/
+/app/release/
+crowdin.yml
+# Kotlin
+**/.kotlin/
+*.jks
+*.keystore
+*.idsig
+
+# Dev & local files
+ign.md
+.docs
+sentry.properties
+/.mcp.json
+/.claude/
+.omc/
+/composeApp/kcef-bundle/
+# libmpv native libraries
+/mpv-natives/
+# Conveyor generated files & output
+/desktopApp/generated.conveyor.conf
+/output/

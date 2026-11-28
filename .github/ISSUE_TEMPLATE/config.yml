@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Latest Releases & APK Downloads
+    url: https://github.com/jaybhayeom/zylo/releases
+    about: Download the latest signed Zylo.apk and view release notes
+  - name: Project Documentation
+    url: https://github.com/jaybhayeom/zylo#readme
+    about: Check installation instructions, features, and build steps in the README
